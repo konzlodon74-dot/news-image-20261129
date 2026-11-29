@@ -1,11 +1,11 @@
 # news-image-20261129
 
 One-image summary of world news from **Sunday 29 November 2026** for the
-make.fun bounty: https://make.fun/bounty/news-image-20261129
+[make.fun bounty](https://make.fun/bounty/news-image-20261129).
 
-![make.fun](https://make.fun/badge/news-image-20261129.svg)
-![rank](https://make.fun/badge/news-image-20261129/konzlodon74-dot/news-image-20261129/rank.svg)
-![reward](https://make.fun/badge/news-image-20261129/konzlodon74-dot/news-image-20261129/reward.svg)
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/konzlodon74-dot/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/konzlodon74-dot/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
 
 ## What it does
 
