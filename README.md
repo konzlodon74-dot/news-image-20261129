@@ -1,26 +1,11 @@
-# news-image-20261129
-
-One-image summary of world news from **Sunday 29 November 2026** for the
-[make.fun bounty](https://make.fun/bounty/news-image-20261129).
+# news-image-20261129 — The World in One Image
 
 [![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
 [![rank](https://make.fun/badge/news-image-20261129/konzlodon74-dot/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/konzlodon74-dot/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
 
-## What it does
+Bounty: https://make.fun/bounty/news-image-20261129
 
-`main.py` copies the bundled `entry.png` (1024x1024 PNG, < 1 MiB) to
-`/output/entry.png`. No network access at run time.
+A single 1024×1024 image summarizing world news of Sunday 29 November 2026 (full day, UTC). This is the FINAL full-day edition: 32 stories first reported 29 Nov 2026 — 13 illustrated lead cards with big numbers, named sources and OFFICIAL/CONFIRMED/REPORTED trust tags, a world map with numbered pins, a UTC timeline strip, a day-in-numbers strip, a compact ALSO TODAY list, and a DATE CHECK footer listing 30-Nov follow-ups that were deliberately excluded.
 
-The image packs 32 verified stories that happened or were first reported on
-29 November 2026: 13 illustrated cards with big numbers, named sources and
-OFFICIAL / CONFIRMED / REPORTED trust tags, a dotted world map with numbered
-pins, a UTC timeline strip, a "day in numbers" strip, and a DATE CHECK
-footer listing stories from other days that were excluded.
-
-## Rebuild the image
-
-```sh
-python3 build_image.py   # renders entry.png with Pillow + DejaVu fonts
-python3 main.py          # copies entry.png to /output/entry.png
-```
+`compose_image.py` draws `entry.png` with PIL; `main.py` copies it to the make.fun output directory.

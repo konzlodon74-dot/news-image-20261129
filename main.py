@@ -1,29 +1,26 @@
-#!/usr/bin/env python3
-"""Entry point for the news-image-20261129 bounty.
+"""Entrypoint for news-image-20261129 (FINAL full-day edition).
 
-Copies the bundled one-image summary of Sunday 29 November 2026 world news
-to /output/entry.png. No network access is used at run time.
+Copies the pre-rendered entry.png (drawn by compose_image.py) into the
+make.fun output directory. Falls back to the current directory when
+/output cannot be created, and fails loudly if the image is missing.
 """
 import os
 import shutil
 import sys
 
 
-def main() -> int:
-    here = os.path.dirname(os.path.abspath(__file__))
-    src = os.path.join(here, "entry.png")
-    with open(src, "rb") as fh:
-        magic = fh.read(8)
-    if magic != b"\x89PNG\r\n\x1a\n":
-        print("bundled entry.png is not a valid PNG", file=sys.stderr)
-        return 1
-    out_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    dst = os.path.join(out_dir, "entry.png")
-    shutil.copyfile(src, dst)
-    print(f"wrote {dst} ({os.path.getsize(dst)} bytes)")
-    return 0
+def main():
+    src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "entry.png")
+    if not os.path.exists(src):
+        sys.exit(f"entry.png not found next to main.py: {src}")
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    try:
+        os.makedirs(out_dir, exist_ok=True)
+    except OSError:
+        out_dir = os.getcwd()
+    shutil.copyfile(src, os.path.join(out_dir, "entry.png"))
+    print(f"copied entry.png -> {out_dir}")
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
